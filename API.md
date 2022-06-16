@@ -90,13 +90,20 @@ POST api/v1/boards/{boardId}/posts
 - request
 ```
 {
-  title : "제목"
-  content : "내용"
+  title : "제목",
+  content : "내용",
   isAnonymous : true
 }
 ```
 - response
 ```
+SUCCESS 201
+{
+  message : "생성 완료",
+  data : {
+    post_id : 2
+  }
+}
 ```
 ### 게시글 수정
 - url
@@ -106,12 +113,19 @@ PATCH api/v1/boards/{boardId}/posts/{postId}
 - request
 ```
 {
-  title : "제목"
+  title : "제목",
   content : "내용"
 }
 ```
 - response
 ```
+SUCCESS 200
+{
+  message : "수정 완료",
+  data : {
+    post_id : 2
+  }
+}
 ```
 ### 게시글 삭제
 - url
@@ -120,11 +134,15 @@ DELETE api/v1/boards/{boardId}/posts/{postId}
 ```
 - response
 ```
+SUCCESS 200
+{
+  message : "삭제 완료"
+}
 ```
 ### 게시글 검색
 - url
 ```
-GET api/v1/posts?keyword=?
+GET api/v1/posts?keyword=&page=&size=
 ```
 - response
 ```
@@ -137,5 +155,14 @@ POST api/v1/posts/{postId}/like
 ```
 - response
 ```
-
+SUCCESS 200
+{
+  message : "좋아요 취소"
+}
+```
+```
+SUCCESS 201
+{
+  message : "좋아요"
+}
 ```
