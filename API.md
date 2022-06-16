@@ -12,7 +12,7 @@ GET api/v1/boards/{boardId}/posts?page=&size=
 ### 핫 게시판 게시글 다건 조회
 - url
 ```
-GET api/v1/hotposts?page=&size=
+GET api/v1/posts/hot?page=&size=
 ```
 - response
 ```
@@ -21,7 +21,7 @@ GET api/v1/hotposts?page=&size=
 ### 베스트 게시판 게시글 다건 조회
 - url
 ```
-GET api/v1/bestposts?page=&size=
+GET api/v1/posts/best?page=&size=
 ```
 - response
 ```
@@ -30,7 +30,7 @@ GET api/v1/bestposts?page=&size=
 ### 내가 쓴 글 조회
 - url
 ```
-GET api/v1/myposts
+GET api/v1/my/posts
 ```
 - response
 ```
@@ -39,7 +39,7 @@ GET api/v1/myposts
 ### 내가 댓글 단 글 조회
 - url
 ```
-GET api/v1/mycommentposts
+GET api/v1/my/commentposts
 ```
 - response
 ```
