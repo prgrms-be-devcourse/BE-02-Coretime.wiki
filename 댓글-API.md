@@ -27,16 +27,33 @@ CreatedDate: 2022.06.26
 
 </br>
 
-#### 댓글 생성 Request
+#### 댓글 생성 Request - 부모 댓글 없을 때
 
 ```json
+"method": "POST"
+"uri": "/api/v1/comments"
+"body" : {
+    "userId" : 1,
+    "postId" : 1,
+    "parentId" : null,
+    "isPostAnonymous" : true,
+    "isCommentAnonymous" : true,
+    "content" : "test1"
+}
 
 ```
 
-#### 댓글 생성 Response
+#### 댓글 생성 Response - 부모 댓글 없을때
 
 ```json
+HTTP/1.1 201 
+Location: http://localhost:8080
+Content-Type: application/json
 
+{
+  "id": 2,
+  "content": "test1"
+}
 ```
 
 ### 02. 댓글 조회
