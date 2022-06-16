@@ -105,30 +105,50 @@ SUCCESS 201
 
 ## 친구 요청 거절
 ### REQUEST
-
-### RESPONSE
-
-## 친구 요청 받은 목록
-### REQUEST
-
-### RESPONSE
-
-## 친구 요청 보낸 목록
-### REQUEST
-
-### RESPONSE
-
-## 친구 목록 조회
-### REQUEST
 * request url
 ```
-GET /api/v1/friends?page={page}&size={size}
+DELETE /api/v1/friends/requests/refuse
 ```
 
 * request body
 ```
 {
-  "userId": "2"
+  "followerId": "1",
+  "followeeId": "2"
+}
+```
+ ```followerId```: 친구 요청을 하는 사용자의 ID  
+ ```followeeId```: 친구 요청을 받는 사용자의 ID  
+
+### RESPONSE
+* 성공
+```
+SUCCESS 200
+{
+  "message": "친구 요청 거절 완료"
+}
+```
+
+* 실패   
+친구 요청이 없는 경우나 이미 친구인 경우 발생한 경우 친구 요청을 거절할 수 없다.
+```
+{
+  "errorCode": "",
+  "message": "친구 요청 거절 실패"
+}
+```
+## 친구 요청 목록
+### REQUEST
+* request uri
+```
+GET /api/v1/friends/requests?type={type}&page={page}&size={size}
+```
+```type```: 요청 보낸 목록의 경우 SEND, 요청 받은 목록의 경우 ACCEPT
+
+* request body
+```
+{
+  "userId": "1"
 }
 ```
 
@@ -140,7 +160,7 @@ SUCCESS 200
   "data": {
       "content": [
         {
-            "id": 1,
+            "id": "2",
             "nickname": "jerry"
         },
         ...
@@ -173,7 +193,64 @@ SUCCESS 200
   }
 }
 ```
-```nickname```으로 기본 정렬하여 응답.  
+
+
+## 친구 목록 조회
+### REQUEST
+* request url
+```
+GET /api/v1/friends?page={page}&size={size}
+```
+
+* request body
+```
+{
+  "userId": "2"
+}
+```
+
+### RESPONSE
+```
+SUCCESS 200
+{
+  "message": "친구 요청 목록 조회 성공",
+  "data": {
+      "content": [
+        {
+            "id": "1",
+            "nickname": "jerry"
+        },
+        ...
+      ],
+      "pageable": {
+        "sort": {
+            "empty": true,
+            "sorted": false,
+            "unsorted": true
+          },
+          "offset": 0,
+          "pageNumber": 0,
+          "pageSize": 5,
+          "paged": true,
+          "unpaged": false
+      },
+      "totalPages": 20,
+      "totalElements": 100,
+      "last": false,
+      "size": 5,
+      "number": 0,
+      "sort": {
+          "empty": true,
+          "sorted": false,
+          "unsorted": true
+      },
+      "numberOfElements": 5,
+      "first": false,
+      "empty": false
+  }
+}
+```
+날짜가 오래된순(오름차순)으로 정렬
 
 ## 친구 삭제
 ### REQUEST
