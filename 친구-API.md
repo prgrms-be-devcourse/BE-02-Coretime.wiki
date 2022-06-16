@@ -19,6 +19,7 @@ POST /api/v1/friends/requests
 ### RESPONSE
 * 성공
 ```
+SUCCESS 201
 {
   "message": "친구 요청 완료"
 }
@@ -53,6 +54,7 @@ DELETE /api/v1/friends/requests
 ### RESPONSE
 * 성공
 ```
+SUCCESS 200
 {
   "message": "친구 요청 취소 완료"
 }
@@ -86,12 +88,13 @@ POST /api/v1/friends/requests/accept
 ### RESPONSE
 * 성공
 ```
+SUCCESS 201
 {
   "message": "친구 요청 수락 완료"
 }
 ```
 
-* 취소  
+* 실패   
 친구 요청이 취소된 경우 이를 수락할 수 없다.   
 ```
 {
@@ -131,6 +134,7 @@ GET /api/v1/friends?page={page}&size={size}
 
 ### RESPONSE
 ```
+SUCCESS 200
 {
   "message": "친구 목록 조회 성공",
   "data": {
@@ -187,6 +191,7 @@ DELETE /api/v1/friends
 
 ### RESPONSE
 ```
+SUCCESS 200
 {
   "message": "친구 삭제 성공"  
 }
