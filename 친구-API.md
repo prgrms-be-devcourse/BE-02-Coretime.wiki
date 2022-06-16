@@ -10,11 +10,11 @@ POST /api/v1/friends/requests
 ```
 {
    followerId: “1”,
-   followeeId: “2”,	
+   followeeId: “2”
 }
 ```
-  * ```followerId```: 친구 요청을 하는 사용자의 ID
-  * ```followeeId```: 친구 요청을 받는 사용자의 ID
+ ```followerId```: 친구 요청을 하는 사용자의 ID  
+ ```followeeId```: 친구 요청을 받는 사용자의 ID  
 
 ### RESPONSE
 * 성공
@@ -44,11 +44,11 @@ DELETE /api/v1/friends/requests
 ```
 {
   followerId: “1”,
-  followeeId: “2”,	
+  followeeId: “2”	
 }
 ```
-  * ```followerId```: 친구 요청을 하는 사용자의 ID
-  * ```followeeId```: 친구 요청을 받는 사용자의 ID
+  ```followerId```: 친구 요청을 하는 사용자의 ID  
+  ```followeeId```: 친구 요청을 받는 사용자의 ID  
 
 ### RESPONSE
 * 성공
@@ -67,14 +67,120 @@ DELETE /api/v1/friends/requests
 ```
 
 ## 친구 요청 수락
+### REQUEST
+* request url
+```
+POST /api/v1/friends/requests/accept
+```
 
+* request body
+```
+{
+  followerId: “2”,
+  followeeId: “1”	
+}
+```
+  ```followerId```: 친구 요청을 수락하는 사용자의 ID   
+  ```followeeId```: 친구 요청을 보낸 사용자의 ID   
+
+### RESPONSE
+* 성공
+```
+{
+  message: "친구 요청 수락 완료"
+}
+```
+
+* 취소  
+친구 요청이 취소된 경우 이를 수락할 수 없다.   
+```
+{
+  errorCode: "",
+  message: "친구 요청 수락 실패"
+}
+```
 
 ## 친구 요청 거절
+### REQUEST
+
+### RESPONSE
 
 ## 친구 요청 받은 목록
+### REQUEST
+
+### RESPONSE
 
 ## 친구 요청 보낸 목록
+### REQUEST
+
+### RESPONSE
 
 ## 친구 목록 조회
+### REQUEST
+* request url
+```
+GET /api/v1/friends?page={page}&size={size}
+```
+
+* request body
+```
+{
+  userId: "2"
+}
+```
+
+
+### RESPONSE
+```
+{
+  message: "친구 목록 조회 성공",
+  data: {
+    {
+    content: [
+        {
+            id: 1,
+            nickname: "jerry"
+        },
+        ...
+    ],
+    pageable: {
+        sort: {
+            empty: true,
+            sorted: false,
+            unsorted: true
+        },
+        offset: 0,
+        pageNumber: 0,
+        pageSize: 5,
+        paged: true,
+        unpaged: false
+    },
+    totalPages: 20,
+    totalElements: 100,
+    last: false,
+    size: 5,
+    number: 0,
+    sort: {
+        empty: true,
+        sorted: false,
+        unsorted: true
+    },
+    numberOfElements: 5,
+    first: false,
+    empty: false
+}
+  }
+}
+```
+```nickname```으로 기본 정렬하여 응답.  
 
 ## 친구 삭제
+### REQUEST
+* request url
+```
+DELETE /api/v1/friends
+```
+
+### RESPONSE
+```
+```
