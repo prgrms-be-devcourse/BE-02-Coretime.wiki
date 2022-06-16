@@ -56,19 +56,19 @@ SUCCESS 200
 {
   message : "조회 성공"
   data : {
-           post_id : 1,
-           board : {
-                     board_id : 1,
-                     name : "자유게시판"
-                   },
-           user : {
-                    user_id : 1,
-                    nickname : "익명7"
-                  }
-           title : "제목"
-           content : "내용"
-           isAnonymous : true //없어도 되나?
-         }
+    post_id : 1,
+    board : {
+      board_id : 1,
+      name : "자유게시판"
+    },
+    user : {
+      user_id : 1,
+      nickname : "익명7"
+    },
+    title : "제목"
+    content : "내용"
+    isAnonymous : true //없어도 되나?
+  }
 }
 ```
 ### 게시글 생성
