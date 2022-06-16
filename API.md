@@ -12,7 +12,7 @@ GET api/v1/boards/{boardId}/posts?page=&size=
 ### 핫 게시판 게시글 다건 조회
 - url
 ```
-GET api/v1/hot/posts?page=&size=
+GET api/v1/hotposts?page=&size=
 ```
 - response
 ```
@@ -21,7 +21,7 @@ GET api/v1/hot/posts?page=&size=
 ### 베스트 게시판 게시글 다건 조회
 - url
 ```
-GET api/v1/best/posts?page=&size=
+GET api/v1/bestposts?page=&size=
 ```
 - response
 ```
