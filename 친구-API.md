@@ -9,8 +9,8 @@ POST /api/v1/friends/requests
 * request body
 ```
 {
-   followerId: “1”,
-   followeeId: “2”
+   "followerId": “1”,
+   "followeeId": “2”
 }
 ```
  ```followerId```: 친구 요청을 하는 사용자의 ID  
@@ -20,7 +20,7 @@ POST /api/v1/friends/requests
 * 성공
 ```
 {
-  message: "친구 요청 완료"
+  "message": "친구 요청 완료"
 }
 ```
 
@@ -28,8 +28,8 @@ POST /api/v1/friends/requests
 ID가 존재하지 않는 경우 친구 요청을 수행할 수 없다.
 ```
 {
-  errorCode: "",
-  message: "친구 요청 실패"
+  "errorCode": "",
+  "message": "친구 요청 실패"
 }
 ```
 
@@ -43,8 +43,8 @@ DELETE /api/v1/friends/requests
 * request body
 ```
 {
-  followerId: “1”,
-  followeeId: “2”	
+  "followerId": “1”,
+  "followeeId": “2”	
 }
 ```
   ```followerId```: 친구 요청을 하는 사용자의 ID  
@@ -54,15 +54,15 @@ DELETE /api/v1/friends/requests
 * 성공
 ```
 {
-  message: "친구 요청 취소 완료"
+  "message": "친구 요청 취소 완료"
 }
 ```
 * 실패   
 이미 친구 요청이 수락된 경우 친구 요청 취소를 할 수 없다.
 ```
 {
-  errorCode: "",
-  message: "친구 요청 취소 실패"
+  "errorCode": "",
+  "message": "친구 요청 취소 실패"
 }
 ```
 
@@ -76,8 +76,8 @@ POST /api/v1/friends/requests/accept
 * request body
 ```
 {
-  followerId: “2”,
-  followeeId: “1”	
+  "followerId": “2”,
+  "followeeId": “1”	
 }
 ```
   ```followerId```: 친구 요청을 수락하는 사용자의 ID   
@@ -87,7 +87,7 @@ POST /api/v1/friends/requests/accept
 * 성공
 ```
 {
-  message: "친구 요청 수락 완료"
+  "message": "친구 요청 수락 완료"
 }
 ```
 
@@ -95,8 +95,8 @@ POST /api/v1/friends/requests/accept
 친구 요청이 취소된 경우 이를 수락할 수 없다.   
 ```
 {
-  errorCode: "",
-  message: "친구 요청 수락 실패"
+  "errorCode": "",
+  "message": "친구 요청 수락 실패"
 }
 ```
 
@@ -125,49 +125,48 @@ GET /api/v1/friends?page={page}&size={size}
 * request body
 ```
 {
-  userId: "2"
+  "userId": "2"
 }
 ```
-
 
 ### RESPONSE
 ```
 {
-  message: "친구 목록 조회 성공",
-  data: {
+  "message": "친구 목록 조회 성공",
+  "data": {
     {
-    content: [
+    "content": [
         {
-            id: 1,
-            nickname: "jerry"
+            "id": 1,
+            "nickname": "jerry"
         },
         ...
     ],
-    pageable: {
-        sort: {
-            empty: true,
-            sorted: false,
-            unsorted: true
+    "pageable": {
+        "sort": {
+            "empty": true,
+            "sorted": false,
+            "unsorted": true
         },
-        offset: 0,
-        pageNumber: 0,
-        pageSize: 5,
-        paged: true,
-        unpaged: false
+        "offset": 0,
+        "pageNumber": 0,
+        "pageSize": 5,
+        "paged": true,
+        "unpaged": false
     },
-    totalPages: 20,
-    totalElements: 100,
-    last: false,
-    size: 5,
-    number: 0,
-    sort: {
-        empty: true,
-        sorted: false,
-        unsorted: true
+    "totalPages": 20,
+    "totalElements": 100,
+    "last": false,
+    "size": 5,
+    "number": 0,
+    "sort": {
+        "empty": true,
+        "sorted": false,
+        "unsorted": true
     },
-    numberOfElements: 5,
-    first: false,
-    empty: false
+    "numberOfElements": 5,
+    "first": false,
+    "empty": false
 }
   }
 }
@@ -180,7 +179,17 @@ GET /api/v1/friends?page={page}&size={size}
 ```
 DELETE /api/v1/friends
 ```
+* request body
+```
+{
+  "userId": "1",
+  "friendId": "2"
+}
+```
 
 ### RESPONSE
 ```
+{
+  "message": "친구 삭제 성공"  
+}
 ```
