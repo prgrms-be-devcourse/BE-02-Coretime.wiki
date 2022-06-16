@@ -1,6 +1,5 @@
-# API 명세 페이지입니다.
-## 게시글 API
-### 게시판 별 게시글 다건 조회
+# 게시글 API 명세 페이지입니다.
+## 게시판 별 게시글 다건 조회
 - url
 ```
 GET api/v1/boards/{boardId}/posts?page=&size=
@@ -9,7 +8,7 @@ GET api/v1/boards/{boardId}/posts?page=&size=
 ```
 
 ```
-### 핫 게시판 게시글 다건 조회
+## 핫 게시판 게시글 다건 조회
 - url
 ```
 GET api/v1/posts/hot?page=&size=
@@ -18,7 +17,7 @@ GET api/v1/posts/hot?page=&size=
 ```
 
 ```
-### 베스트 게시판 게시글 다건 조회
+## 베스트 게시판 게시글 다건 조회
 - url
 ```
 GET api/v1/posts/best?page=&size=
@@ -27,7 +26,7 @@ GET api/v1/posts/best?page=&size=
 ```
 
 ```
-### 내가 쓴 글 조회
+## 내가 쓴 글 조회
 - url
 ```
 GET api/v1/my/posts
@@ -36,7 +35,7 @@ GET api/v1/my/posts
 ```
 
 ```
-### 내가 댓글 단 글 조회
+## 내가 댓글 단 글 조회
 - url
 ```
 GET api/v1/my/commentposts
@@ -45,7 +44,7 @@ GET api/v1/my/commentposts
 ```
 
 ```
-### 게시글 단건 조회
+## 게시글 단건 조회
 - url
 ```
 GET api/v1/posts/{postId}
@@ -82,7 +81,7 @@ SUCCESS 200
   }
 }
 ```
-### 게시글 생성
+## 게시글 생성
 - url
 ```
 POST api/v1/boards/{boardId}/posts
@@ -105,7 +104,7 @@ SUCCESS 201
   }
 }
 ```
-### 게시글 수정
+## 게시글 수정
 - url
 ```
 PATCH api/v1/boards/{boardId}/posts/{postId}
@@ -127,7 +126,7 @@ SUCCESS 200
   }
 }
 ```
-### 게시글 삭제
+## 게시글 삭제
 - url
 ```
 DELETE api/v1/boards/{boardId}/posts/{postId}
@@ -139,7 +138,7 @@ SUCCESS 200
   message : "삭제 완료"
 }
 ```
-### 게시글 검색
+## 게시글 검색
 - url
 ```
 GET api/v1/posts?keyword=&page=&size=
@@ -148,7 +147,7 @@ GET api/v1/posts?keyword=&page=&size=
 ```
 
 ```
-### 게시글 좋아요
+## 게시글 좋아요
 - url
 ```
 POST api/v1/posts/{postId}/like
