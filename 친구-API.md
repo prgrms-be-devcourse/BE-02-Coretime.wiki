@@ -134,40 +134,38 @@ GET /api/v1/friends?page={page}&size={size}
 {
   "message": "친구 목록 조회 성공",
   "data": {
-    {
-    "content": [
+      "content": [
         {
             "id": 1,
             "nickname": "jerry"
         },
         ...
-    ],
-    "pageable": {
+      ],
+      "pageable": {
         "sort": {
             "empty": true,
             "sorted": false,
             "unsorted": true
-        },
-        "offset": 0,
-        "pageNumber": 0,
-        "pageSize": 5,
-        "paged": true,
-        "unpaged": false
-    },
-    "totalPages": 20,
-    "totalElements": 100,
-    "last": false,
-    "size": 5,
-    "number": 0,
-    "sort": {
-        "empty": true,
-        "sorted": false,
-        "unsorted": true
-    },
-    "numberOfElements": 5,
-    "first": false,
-    "empty": false
-}
+          },
+          "offset": 0,
+          "pageNumber": 0,
+          "pageSize": 5,
+          "paged": true,
+          "unpaged": false
+      },
+      "totalPages": 20,
+      "totalElements": 100,
+      "last": false,
+      "size": 5,
+      "number": 0,
+      "sort": {
+          "empty": true,
+          "sorted": false,
+          "unsorted": true
+      },
+      "numberOfElements": 5,
+      "first": false,
+      "empty": false
   }
 }
 ```
