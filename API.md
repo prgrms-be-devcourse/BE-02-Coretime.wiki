@@ -9,6 +9,42 @@ GET api/v1/boards/{boardId}/posts?page=&size=
 ```
 
 ```
+### 핫 게시판 게시글 다건 조회
+- url
+```
+GET api/v1/hot/posts?page=&size=
+```
+- response
+```
+
+```
+### 베스트 게시판 게시글 다건 조회
+- url
+```
+GET api/v1/best/posts?page=&size=
+```
+- response
+```
+
+```
+### 내가 쓴 글 조회
+- url
+```
+GET api/v1/myposts
+```
+- response
+```
+
+```
+### 내가 댓글 단 글 조회
+- url
+```
+GET api/v1/mycommentposts
+```
+- response
+```
+
+```
 ### 게시글 단건 조회
 - url
 ```
@@ -16,7 +52,24 @@ GET api/v1/posts/{postId}
 ```
 - response
 ```
-
+SUCCESS 200
+{
+  message : "조회 성공"
+  data : {
+           post_id : 1,
+           board : {
+                     board_id : 1,
+                     name : "자유게시판"
+                   },
+           user : {
+                    user_id : 1,
+                    nickname : "익명7"
+                  }
+           title : "제목"
+           content : "내용"
+           isAnonymous : true //없어도 되나?
+         }
+}
 ```
 ### 게시글 생성
 - url
@@ -56,4 +109,22 @@ DELETE api/v1/boards/{boardId}/posts/{postId}
 ```
 - response
 ```
+```
+### 게시글 검색
+- url
+```
+GET api/v1/posts?keyword=?
+```
+- response
+```
+
+```
+### 게시글 좋아요
+- url
+```
+POST api/v1/posts/{postId}/like
+```
+- response
+```
+
 ```
