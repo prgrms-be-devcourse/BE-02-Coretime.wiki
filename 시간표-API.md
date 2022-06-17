@@ -11,7 +11,6 @@ POST /api/v1/timetables
   "name": "시간표1",
   "semester": "SECOND",
   "year": 2022,
-  "userId": "1"
 }
 ```
 ```semester```: FIRST, SECOND, SUMMER, WINNER
@@ -29,13 +28,6 @@ SUCCESS 201
 * request url
 ```
 GET /api/v1/timetables?page={page}&size={size}
-```
-
-* request body
-```
-{
-  "userId": "1"
-}
 ```
 
 ### RESPONSE
