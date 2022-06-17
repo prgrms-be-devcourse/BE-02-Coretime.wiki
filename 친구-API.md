@@ -9,11 +9,9 @@ POST /api/v1/friends/requests
 * request body
 ```
 {
-   "followerId": “1”,
    "followeeId": “2”
 }
 ```
- ```followerId```: 친구 요청을 하는 사용자의 ID  
  ```followeeId```: 친구 요청을 받는 사용자의 ID  
 
 ### RESPONSE
@@ -44,11 +42,9 @@ DELETE /api/v1/friends/requests
 * request body
 ```
 {
-  "followerId": “1”,
   "followeeId": “2”	
 }
 ```
-  ```followerId```: 친구 요청을 하는 사용자의 ID  
   ```followeeId```: 친구 요청을 받는 사용자의 ID  
 
 ### RESPONSE
@@ -78,11 +74,9 @@ POST /api/v1/friends/requests/accept
 * request body
 ```
 {
-  "followerId": “2”,
   "followeeId": “1”	
 }
 ```
-  ```followerId```: 친구 요청을 수락하는 사용자의 ID   
   ```followeeId```: 친구 요청을 보낸 사용자의 ID   
 
 ### RESPONSE
@@ -95,7 +89,7 @@ SUCCESS 201
 ```
 
 * 실패   
-친구 요청이 취소된 경우 이를 수락할 수 없다.   
+친구 요청이 취소된 경우나 이미 친구인 경우 이를 수락할 수 없다.   
 ```
 {
   "errorCode": "",
@@ -113,12 +107,10 @@ DELETE /api/v1/friends/requests/refuse
 * request body
 ```
 {
-  "followerId": "1",
-  "followeeId": "2"
+  "followerId": "1"
 }
 ```
  ```followerId```: 친구 요청을 하는 사용자의 ID  
- ```followeeId```: 친구 요청을 받는 사용자의 ID  
 
 ### RESPONSE
 * 성공
@@ -144,13 +136,6 @@ SUCCESS 200
 GET /api/v1/friends/requests?type={type}&page={page}&size={size}
 ```
 ```type```: 요청 보낸 목록의 경우 SEND, 요청 받은 목록의 경우 ACCEPT
-
-* request body
-```
-{
-  "userId": "1"
-}
-```
 
 ### RESPONSE
 ```
@@ -200,13 +185,6 @@ SUCCESS 200
 * request url
 ```
 GET /api/v1/friends?page={page}&size={size}
-```
-
-* request body
-```
-{
-  "userId": "2"
-}
 ```
 
 ### RESPONSE
@@ -261,7 +239,6 @@ DELETE /api/v1/friends
 * request body
 ```
 {
-  "userId": "1",
   "friendId": "2"
 }
 ```
