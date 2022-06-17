@@ -123,7 +123,7 @@ SUCCESS 200
 }
 ```
 ## 게시글 삭제
-### url
+### request
 ```
 DELETE api/v1/boards/{boardId}/posts/{postId}
 ```
@@ -135,7 +135,7 @@ SUCCESS 200
 }
 ```
 ## 게시글 검색
-### url
+### request
 ```
 GET api/v1/posts?keyword=&page=&size=
 ```
@@ -144,7 +144,7 @@ GET api/v1/posts?keyword=&page=&size=
 
 ```
 ## 게시글 좋아요
-### url
+### request
 ```
 POST api/v1/posts/{postId}/like
 ```
