@@ -108,11 +108,17 @@ GET /api/v1/timetables/{timeTableId}
     }
   }
 }
-
 ```
+```day```: MON, TUE, WED, THU, FRI, SAT, SUN
 
 
-## 시간표 수정 ...
+## official 강의 추가
+
+## official 강의 시간표에 추가
+
+## custom 강의 추가 및 시간표에 추가
+
+## 시간표에서 강의 삭제
 
 ## 시간표 삭제
 ### REQUEST
