@@ -147,7 +147,7 @@ GET /api/v1/friends/requests?type={type}&page={page}&size={size}
 ```
 SUCCESS 200
 {
-  "message": "친구 목록 조회 성공",
+  "message": "친구 목록 조회 완료",
   "data": {
       "content": [
         {
