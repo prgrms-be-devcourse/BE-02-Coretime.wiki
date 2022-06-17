@@ -51,10 +51,60 @@ SUCCESS 200
 }
 ```
 
-
 ## 시간표 조회
 ### REQUEST
+* request url
+```
+GET /api/v1/timetables/{timeTableId}
+```
+
 ### RESPONSE
+```
+{
+  "timeTableId": "11",
+  "name": "시간표1",
+  "year": 2022,
+  "semester": "SECOND",
+  "lectures": [
+    {
+       "lectureId":"22",
+       "name":"객체지향프로그래밍2",
+       "professor": "조세형",
+       "classRoom": "Y5411",
+       "lectureDetails": [
+         {
+           "day": "MON"
+           "startTime": "09:00",
+           "endTime": "10:50"
+         },
+         {
+           "day": "WED"
+           "startTime": "09:00",
+           "endTime": "09:50"
+         }
+       ]
+    },
+    {
+       "lectureId":"22",
+       "name":"프로젝트 회의",
+       "lectureDetails": [
+         {
+           "day": "TUE"
+           "startTime": "15:00",
+           "endTime": "16:50"
+         },
+         {
+           "day": "THU"
+           "startTime": "15:00",
+           "endTime": "15:50"
+         }
+       ]
+    },
+    ...
+  ]
+}
+```
+
 
 ## 시간표 수정 ...
 
