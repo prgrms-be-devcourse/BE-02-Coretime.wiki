@@ -1,6 +1,6 @@
 게시글 API 명세 페이지입니다.
 ## 게시판 별 게시글 다건 조회
-- url
+### request
 ```
 GET api/v1/boards/{boardId}/posts?page=&size=
 ```
@@ -9,7 +9,7 @@ GET api/v1/boards/{boardId}/posts?page=&size=
 
 ```
 ## 핫 게시판 게시글 다건 조회
-### url
+### request
 ```
 GET api/v1/posts/hot?page=&size=
 ```
@@ -18,7 +18,7 @@ GET api/v1/posts/hot?page=&size=
 
 ```
 ## 베스트 게시판 게시글 다건 조회
-### url
+### request
 ```
 GET api/v1/posts/best?page=&size=
 ```
@@ -27,7 +27,7 @@ GET api/v1/posts/best?page=&size=
 
 ```
 ## 내가 쓴 글 조회
-### url
+### request
 ```
 GET api/v1/my/posts
 ```
@@ -36,7 +36,7 @@ GET api/v1/my/posts
 
 ```
 ## 내가 댓글 단 글 조회
-### url
+### request
 ```
 GET api/v1/my/commentposts
 ```
@@ -45,7 +45,7 @@ GET api/v1/my/commentposts
 
 ```
 ## 게시글 단건 조회
-### url
+### request
 ```
 GET api/v1/posts/{postId}
 ```
@@ -82,12 +82,10 @@ SUCCESS 200
 }
 ```
 ## 게시글 생성
-### url
-```
-POST api/v1/boards/{boardId}/posts
-```
 ### request
 ```
+POST api/v1/boards/{boardId}/posts
+
 {
   title : "제목",
   content : "내용",
@@ -105,12 +103,10 @@ SUCCESS 201
 }
 ```
 ## 게시글 수정
-### url
-```
-PATCH api/v1/boards/{boardId}/posts/{postId}
-```
 ### request
 ```
+PATCH api/v1/boards/{boardId}/posts/{postId}
+
 {
   title : "제목",
   content : "내용"
