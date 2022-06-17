@@ -4,52 +4,52 @@
 ```
 GET api/v1/boards/{boardId}/posts?page=&size=
 ```
-- response
+### response
 ```
 
 ```
 ## 핫 게시판 게시글 다건 조회
-- url
+### url
 ```
 GET api/v1/posts/hot?page=&size=
 ```
-- response
+### response
 ```
 
 ```
 ## 베스트 게시판 게시글 다건 조회
-- url
+### url
 ```
 GET api/v1/posts/best?page=&size=
 ```
-- response
+### response
 ```
 
 ```
 ## 내가 쓴 글 조회
-- url
+### url
 ```
 GET api/v1/my/posts
 ```
-- response
+### response
 ```
 
 ```
 ## 내가 댓글 단 글 조회
-- url
+### url
 ```
 GET api/v1/my/commentposts
 ```
-- response
+### response
 ```
 
 ```
 ## 게시글 단건 조회
-- url
+### url
 ```
 GET api/v1/posts/{postId}
 ```
-- response
+### response
 ```
 SUCCESS 200
 {
@@ -82,11 +82,11 @@ SUCCESS 200
 }
 ```
 ## 게시글 생성
-- url
+### url
 ```
 POST api/v1/boards/{boardId}/posts
 ```
-- request
+### request
 ```
 {
   title : "제목",
@@ -94,7 +94,7 @@ POST api/v1/boards/{boardId}/posts
   isAnonymous : true
 }
 ```
-- response
+### response
 ```
 SUCCESS 201
 {
@@ -105,18 +105,18 @@ SUCCESS 201
 }
 ```
 ## 게시글 수정
-- url
+### url
 ```
 PATCH api/v1/boards/{boardId}/posts/{postId}
 ```
-- request
+### request
 ```
 {
   title : "제목",
   content : "내용"
 }
 ```
-- response
+### response
 ```
 SUCCESS 200
 {
@@ -127,11 +127,11 @@ SUCCESS 200
 }
 ```
 ## 게시글 삭제
-- url
+### url
 ```
 DELETE api/v1/boards/{boardId}/posts/{postId}
 ```
-- response
+### response
 ```
 SUCCESS 200
 {
@@ -139,20 +139,20 @@ SUCCESS 200
 }
 ```
 ## 게시글 검색
-- url
+### url
 ```
 GET api/v1/posts?keyword=&page=&size=
 ```
-- response
+### response
 ```
 
 ```
 ## 게시글 좋아요
-- url
+### url
 ```
 POST api/v1/posts/{postId}/like
 ```
-- response
+### response
 ```
 SUCCESS 200
 {
