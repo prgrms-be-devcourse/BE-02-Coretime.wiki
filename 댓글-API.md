@@ -177,7 +177,7 @@ Post쪽 다시 보고 수정하겠습니다..
 "method": "PUT"
 "uri": "/api/v1/board/{id}/posts/{id}/comments"
 "body": {
-  "commentId" : 1;
+  "commentId" : 1
 }
 ```
 
