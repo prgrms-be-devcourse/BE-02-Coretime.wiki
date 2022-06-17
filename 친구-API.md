@@ -63,7 +63,7 @@ SUCCESS 200
 ```
 {
   "errorCode": "",
-  "message": "친구 요청 취소 실패"
+  "message": ""
 }
 ```
 
@@ -92,11 +92,12 @@ SUCCESS 201
 ```
 
 * 실패   
-친구 요청이 취소된 경우나 이미 친구인 경우 이를 수락할 수 없다.   
+  * 친구 요청이 존재하지 않는 경우
+  * 이미 친구인 경우
 ```
 {
   "errorCode": "",
-  "message": "친구 요청 수락 실패"
+  "message": ""
 }
 ```
 
@@ -125,20 +126,22 @@ SUCCESS 200
 ```
 
 * 실패   
-친구 요청이 없는 경우나 이미 친구인 경우 발생한 경우 친구 요청을 거절할 수 없다.
+  * 친구 요청이 없는 경우
+  * 이미 친구인 경우
 ```
 {
   "errorCode": "",
-  "message": "친구 요청 거절 실패"
+  "message": ""
 }
 ```
+
 ## 친구 요청 목록
 ### REQUEST
 * request uri
 ```
 GET /api/v1/friends/requests?type={type}&page={page}&size={size}
 ```
-```type```: 요청 보낸 목록의 경우 SEND, 요청 받은 목록의 경우 ACCEPT
+```type```: 요청 보낸 목록의 경우 SEND, 요청 받은 목록의 경우 ACCEPT, 필수적으로 전달해야함
 
 ### RESPONSE
 ```
@@ -194,7 +197,7 @@ GET /api/v1/friends?page={page}&size={size}
 ```
 SUCCESS 200
 {
-  "message": "친구 요청 목록 조회 성공",
+  "message": "친구 요청 목록 조회 완료",
   "data": {
       "content": [
         {
@@ -247,9 +250,19 @@ DELETE /api/v1/friends
 ```
 
 ### RESPONSE
+* 성공
 ```
 SUCCESS 200
 {
   "message": "친구 삭제 성공"  
+}
+```
+
+* 실패
+  * 친구가 아닌 경우
+```
+{
+  "errorCode": "",
+  "message": ""
 }
 ```
