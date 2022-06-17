@@ -13,7 +13,7 @@ POST /api/v1/timetables
   "year": 2022,
 }
 ```
-```semester```: FIRST, SECOND, SUMMER, WINNER
+```semester```: 학기(FIRST, SECOND, SUMMER, WINNER)
 
 ### RESPONSE
 ```
@@ -27,8 +27,10 @@ SUCCESS 201
 ### REQUEST
 * request url
 ```
-GET /api/v1/timetables?page={page}&size={size}
+GET /api/v1/timetables?year={year}&semester={semester}&page={page}&size={size}
 ```
+```year```: 연도
+```semester```: 학기(FIRST, SECOND, SUMMER, WINNER)
 
 ### RESPONSE
 ```
