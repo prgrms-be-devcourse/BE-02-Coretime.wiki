@@ -114,9 +114,13 @@ GET /api/v1/timetables/{timeTableId}
 
 ## official 강의 추가
 
+## official 강의 검색
+
 ## official 강의 시간표에 추가
 
 ## custom 강의 추가 및 시간표에 추가
+
+## 시간표에 추가된 custom 강의 수정
 
 ## 시간표에서 강의 삭제
 
