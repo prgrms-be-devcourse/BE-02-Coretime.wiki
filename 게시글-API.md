@@ -366,6 +366,12 @@ SUCCESS 200
   }
 }
 ```
+```
+FAILED 400
+{
+  message: "해당 ID의 게시글이 존재하지 않습니다."
+}
+```
 ## 게시글 생성
 ### request
 ```
@@ -387,6 +393,12 @@ SUCCESS 201
   }
 }
 ```
+FAILED 400
+{
+  message: "게시글 생성에 필요한 항목이 비어있습니다."
+}
+```
+```
 ## 게시글 수정
 ### request
 ```
@@ -407,6 +419,12 @@ SUCCESS 200
   }
 }
 ```
+FAILED 400
+{
+  message: "게시글 수정에 필요한 항목이 비어있습니다."
+}
+```
+```
 ## 게시글 삭제
 ### request
 ```
@@ -417,6 +435,12 @@ DELETE api/v1/boards/{boardId}/posts/{postId}
 SUCCESS 200
 {
   message : "삭제 완료"
+}
+```
+```
+FAILED 400
+{
+  message: "해당 ID의 게시글이 존재하지 않습니다."
 }
 ```
 ## 게시글 검색
@@ -501,5 +525,11 @@ SUCCESS 200
 SUCCESS 201
 {
   message : "좋아요"
+}
+```
+```
+FAILED 400
+{
+  message: "해당 ID의 게시글이 존재하지 않습니다."
 }
 ```
