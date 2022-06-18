@@ -149,6 +149,33 @@ POST /api/v1/timetables/{timeTableId}/enrollments
 
 ## custom 강의 시간표에 추가
 ### REQUEST
+* request url
+```
+POST /api/v1/timetables/{timeTableId}/custom-lectures
+```
+
+* request body
+```
+{
+  "name": "팀플 회의",
+  "professor": "조세형"
+  "classRoom": "Y5411",
+  "lectureDetails": [
+       {
+         "day": "MON",
+         "startTime": "11:00",
+         "endTime": "11:50"
+       },
+       {
+         "day": "WED",
+         "startTime": "11:00",
+         "endTime": "11:50"
+       }
+  ]
+}
+```
+
+
 ### RESPONSE
 
 ## 시간표에 추가된 custom 강의 수정
