@@ -149,7 +149,7 @@ SUCCESS 200
 ```
 
 ## official 강의 관리
-**일반 사용자가 쓸 수 없는 API**
+**일반 사용자가 사용할 수 없는 API**
 
 ### official 강의 추가
 #### REQUEST
