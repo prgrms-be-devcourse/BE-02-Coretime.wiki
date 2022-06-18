@@ -198,13 +198,21 @@ HTTP/1.1 200
 ### 댓글 좋아요 생성 Request
 
 ```json
-
+"method": "POST"
+"uri": "/api/v1/board/{id}/posts/{id}/comments"
+"body": {
+  "commentId" : 1
+}
 ```
 
 ### 댓글 좋아요 생성 Resposne
 
 ```json
+HTTP/1.1 201
+"message" : "댓글 좋아요 생성 성공",
+  "data": {
 
+  }
 ```
 
 ## 05. 댓글 좋아요 삭제
@@ -214,11 +222,19 @@ HTTP/1.1 200
 ### 댓글 좋아요 삭제 Request
 
 ```json
-
+"method": "DELETE"
+"uri": "/api/v1/board/{id}/posts/{id}/comments"
+"body": {
+  "commentId" : 1
+}
 ```
 
 ### 댓글 좋아요 삭제 Resposne
 
 ```json
-
+HTTP/1.1 200
+"message" : "좋아요 삭제 성공",
+  "data": {
+    
+  }
 ```
