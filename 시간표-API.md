@@ -202,8 +202,45 @@ PUT /api/v1/timetables/{timeTableId}/custom-lectures/{lectureId}
 ```
 
 * request body
+```
+{
+  "name": "팀플 회의",
+  "professor": "조세형"
+  "classRoom": "Y5411",
+  "lectureDetails": [
+       {
+         "lectureDetailId": "44",
+         "day": "MON",
+         "startTime": "11:00",
+         "endTime": "11:50"
+       },
+       {
+         "lectureDetailId": "45",
+         "day": "WED",
+         "startTime": "11:00",
+         "endTime": "11:50"
+       }
+  ]
+}
+```
 
 ### RESPONSE
+* 성공
+```
+SUCCESS 200
+{
+  "message": "시간표에 추가된 custom 강의 수정 완료"
+}
+```
+
+* 실패
+  * 시간이 겹치는 경우
+```
+{
+  "errorCode": "",
+  "message": ""
+}
+```
 
 ## 시간표에서 강의 삭제
 ### REQUEST
