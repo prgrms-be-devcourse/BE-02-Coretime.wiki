@@ -113,6 +113,11 @@ GET /api/v1/timetables/{timeTableId}
 
 ## official 강의 검색
 ### REQUEST
+* request url
+```
+GET /api/v1/lectures/officials?sort={sort}&grade={grade1}&lecture-type={type1}&credit={credit}&searchType={searchType}&search={search}
+```
+
 ### RESPONSE
 
 ## official 강의 시간표에 추가
