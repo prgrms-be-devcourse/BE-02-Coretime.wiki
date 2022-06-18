@@ -111,18 +111,16 @@ GET /api/v1/timetables/{timeTableId}
 ```
 ```day```: MON, TUE, WED, THU, FRI, SAT, SUN
 
-
-## official 강의 추가
-
 ## official 강의 검색
 
 ## official 강의 시간표에 추가
 
-## custom 강의 추가 및 시간표에 추가
+## custom 강의 시간표에 추가
 
 ## 시간표에 추가된 custom 강의 수정
 
 ## 시간표에서 강의 삭제
+
 
 ## 시간표 삭제
 ### REQUEST
@@ -149,3 +147,52 @@ SUCCESS 200
   "message":""
 }
 ```
+
+## official 강의 관리
+**일반 사용자가 쓸 수 없는 API**
+
+### official 강의 추가
+* request url
+```
+POST /api/v1/lectures/officials
+```
+
+* request body
+```
+{
+  "lectures": [
+    {
+      "name": "객체지향프로그래밍2",
+      "professor": "조세형"
+      "classRoom": "Y5411",
+      "semester": "SECOND",
+      "openYear": 2022,
+      "grade": "FRESHMAN",
+      "credit": 3.0,
+      "code": "0917",
+      "lectureType": "MAJOR",
+      "lectureDetails": [
+             {
+               "day": "MON"
+               "startTime": "09:00",
+               "endTime": "10:50"
+             },
+             {
+               "day": "WED"
+               "startTime": "09:00",
+               "endTime": "09:50"
+             }
+       ]
+    },
+    ...
+  ]
+}
+```
+```semester```: 학기(FIRST, SECOND, SUMMER, WINTER)  
+```grade```: 학년(FRESHMAN, SOPHOMORE, JUNIOR, SENIOR)  
+```lectureType```: 강의 종류(MAJOR, ELECTIVE)  
+
+
+### official 강의 수정
+
+### official 강의 삭제
