@@ -10,7 +10,7 @@ SUCCESS 200
 {
   message: "조회 성공",
   data: {
-    "content": [
+    content: [
       {
         post_id : 1,
         board : {
@@ -37,31 +37,31 @@ SUCCESS 200
         ]
       }
     ],
-  "empty": true,
-  "first": true,
-  "last": true,
-  "number": 0,
-  "numberOfElements": 0,
-  "pageable": {
-    "offset": 0,
-    "pageNumber": 0,
-    "pageSize": 0,
-    "paged": true,
-    "sort": {
-      "empty": true,
-      "sorted": true,
-      "unsorted": true
+  empty: true,
+  first: true,
+  last: true,
+  number: 0,
+  numberOfElements: 0,
+  pageable: {
+    offset: 0,
+    pageNumber: 0,
+    pageSize: 0,
+    paged: true,
+    sort: {
+      empty: true,
+      sorted: true,
+      unsorted: true
      },
-     "unpaged": true
+     unpaged: true
    },
-   "size": 0,
-   "sort": {
-     "empty": true,
-     "sorted": true,
-     "unsorted": true
+   size: 0,
+   sort: {
+     empty: true,
+     sorted: true,
+     unsorted: true
     },
-   "totalElements": 0,
-   "totalPages": 0
+   totalElements: 0,
+   totalPages: 0
   }
 }
 ```
@@ -76,7 +76,7 @@ SUCCESS 200
 {
   message: "조회 성공",
   data: {
-    "content": [
+    content: [
       {
         post_id : 1,
         board : {
@@ -103,31 +103,31 @@ SUCCESS 200
         ]
       }
     ],
-  "empty": true,
-  "first": true,
-  "last": true,
-  "number": 0,
-  "numberOfElements": 0,
-  "pageable": {
-    "offset": 0,
-    "pageNumber": 0,
-    "pageSize": 0,
-    "paged": true,
-    "sort": {
-      "empty": true,
-      "sorted": true,
-      "unsorted": true
+  empty: true,
+  first: true,
+  last: true,
+  number: 0,
+  numberOfElements: 0,
+  pageable: {
+    offset: 0,
+    pageNumber: 0,
+    pageSize: 0,
+    paged: true,
+    sort: {
+      empty: true,
+      sorted: true,
+      unsorted: true
      },
-     "unpaged": true
+     unpaged: true
    },
-   "size": 0,
-   "sort": {
-     "empty": true,
-     "sorted": true,
-     "unsorted": true
+   size: 0,
+   sort: {
+     empty: true,
+     sorted: true,
+     unsorted: true
     },
-   "totalElements": 0,
-   "totalPages": 0
+   totalElements: 0,
+   totalPages: 0
   }
 }
 ```
@@ -142,7 +142,7 @@ SUCCESS 200
 {
   message: "조회 성공",
   data: {
-    "content": [
+    content: [
       {
         post_id : 1,
         board : {
@@ -169,31 +169,31 @@ SUCCESS 200
         ]
       }
     ],
-  "empty": true,
-  "first": true,
-  "last": true,
-  "number": 0,
-  "numberOfElements": 0,
-  "pageable": {
-    "offset": 0,
-    "pageNumber": 0,
-    "pageSize": 0,
-    "paged": true,
-    "sort": {
-      "empty": true,
-      "sorted": true,
-      "unsorted": true
+  empty: true,
+  first: true,
+  last: true,
+  number: 0,
+  numberOfElements: 0,
+  pageable: {
+    offset: 0,
+    pageNumber: 0,
+    pageSize: 0,
+    paged: true,
+    sort: {
+      empty: true,
+      sorted: true,
+      unsorted: true
      },
-     "unpaged": true
+     unpaged: true
    },
-   "size": 0,
-   "sort": {
-     "empty": true,
-     "sorted": true,
-     "unsorted": true
+   size: 0,
+   sort: {
+     empty: true,
+     sorted: true,
+     unsorted: true
     },
-   "totalElements": 0,
-   "totalPages": 0
+   totalElements: 0,
+   totalPages: 0
   }
 }
 ```
@@ -208,7 +208,7 @@ SUCCESS 200
 {
   message: "조회 성공",
   data: {
-    "content": [
+    content: [
       {
         post_id : 1,
         board : {
@@ -235,31 +235,31 @@ SUCCESS 200
         ]
       }
     ],
-  "empty": true,
-  "first": true,
-  "last": true,
-  "number": 0,
-  "numberOfElements": 0,
-  "pageable": {
-    "offset": 0,
-    "pageNumber": 0,
-    "pageSize": 0,
-    "paged": true,
-    "sort": {
-      "empty": true,
-      "sorted": true,
-      "unsorted": true
+  empty: true,
+  first: true,
+  last: true,
+  number: 0,
+  numberOfElements: 0,
+  pageable: {
+    offset: 0,
+    pageNumber: 0,
+    pageSize: 0,
+    paged: true,
+    sort: {
+      empty: true,
+      sorted: true,
+      unsorted: true
      },
-     "unpaged": true
+     unpaged: true
    },
-   "size": 0,
-   "sort": {
-     "empty": true,
-     "sorted": true,
-     "unsorted": true
+   size: 0,
+   sort: {
+     empty: true,
+     sorted: true,
+     unsorted: true
     },
-   "totalElements": 0,
-   "totalPages": 0
+   totalElements: 0,
+   totalPages: 0
   }
 }
 ```
@@ -274,7 +274,7 @@ SUCCESS 200
 {
   message: "조회 성공",
   data: {
-    "content": [
+    content: [
       {
         post_id : 1,
         board : {
@@ -301,31 +301,31 @@ SUCCESS 200
         ]
       }
     ],
-  "empty": true,
-  "first": true,
-  "last": true,
-  "number": 0,
-  "numberOfElements": 0,
-  "pageable": {
-    "offset": 0,
-    "pageNumber": 0,
-    "pageSize": 0,
-    "paged": true,
-    "sort": {
-      "empty": true,
-      "sorted": true,
-      "unsorted": true
+  empty: true,
+  first: true,
+  last: true,
+  number: 0,
+  numberOfElements: 0,
+  pageable: {
+    offset: 0,
+    pageNumber: 0,
+    pageSize: 0,
+    paged: true,
+    sort: {
+      empty: true,
+      sorted: true,
+      unsorted: true
      },
-     "unpaged": true
+     unpaged: true
    },
-   "size": 0,
-   "sort": {
-     "empty": true,
-     "sorted": true,
-     "unsorted": true
+   size: 0,
+   sort: {
+     empty: true,
+     sorted: true,
+     unsorted: true
     },
-   "totalElements": 0,
-   "totalPages": 0
+   totalElements: 0,
+   totalPages: 0
   }
 }
 ```
@@ -430,7 +430,7 @@ SUCCESS 200
 {
   message: "검색 성공",
   data: {
-    "content": [
+    content: [
       {
         post_id : 1,
         board : {
@@ -457,31 +457,31 @@ SUCCESS 200
         ]
       }
     ],
-  "empty": true,
-  "first": true,
-  "last": true,
-  "number": 0,
-  "numberOfElements": 0,
-  "pageable": {
-    "offset": 0,
-    "pageNumber": 0,
-    "pageSize": 0,
-    "paged": true,
-    "sort": {
-      "empty": true,
-      "sorted": true,
-      "unsorted": true
+  empty: true,
+  first: true,
+  last: true,
+  number: 0,
+  numberOfElements: 0,
+  pageable: {
+    offset: 0,
+    pageNumber: 0,
+    pageSize: 0,
+    paged: true,
+    sort: {
+      empty: true,
+      sorted: true,
+      unsorted: true
      },
-     "unpaged": true
+     unpaged: true
    },
-   "size": 0,
-   "sort": {
-     "empty": true,
-     "sorted": true,
-     "unsorted": true
+   size: 0,
+   sort: {
+     empty: true,
+     sorted: true,
+     unsorted: true
     },
-   "totalElements": 0,
-   "totalPages": 0
+   totalElements: 0,
+   totalPages: 0
   }
 }
 ```
