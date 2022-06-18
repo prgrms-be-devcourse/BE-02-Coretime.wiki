@@ -152,6 +152,7 @@ SUCCESS 200
 **일반 사용자가 쓸 수 없는 API**
 
 ### official 강의 추가
+#### REQUEST
 * request url
 ```
 POST /api/v1/lectures/officials
@@ -191,6 +192,14 @@ POST /api/v1/lectures/officials
 ```semester```: 학기(FIRST, SECOND, SUMMER, WINTER)  
 ```grade```: 학년(FRESHMAN, SOPHOMORE, JUNIOR, SENIOR)  
 ```lectureType```: 강의 종류(MAJOR, ELECTIVE)  
+
+#### RESPONSE
+```
+SUCCESS 201
+{
+  "message": "official 강의 추가 완료"
+}
+```
 
 
 ### official 강의 수정
