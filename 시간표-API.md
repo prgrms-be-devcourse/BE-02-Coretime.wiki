@@ -112,15 +112,62 @@ GET /api/v1/timetables/{timeTableId}
 ```day```: MON, TUE, WED, THU, FRI, SAT, SUN
 
 ## official 강의 검색
+### REQUEST
+### RESPONSE
 
 ## official 강의 시간표에 추가
+### REQUEST
+* request url
+```
+POST /api/v1/timetables/{timeTableId}/enrollments
+```
+
+* request body
+```
+{
+  "lectureId": "22"
+}
+```
+
+### RESPONSE
+* 성공
+```
+{
+  "message": "official 강의 시간표에 추가 완료"
+}
+```
+
+* 실패
+  * 잘 못된 강의 아이디인 경우
+  * 시간이 중첩되어 추가할 수 없는 경우
+```
+{
+  "errorCode": "",
+  "message": ""
+}
+```
 
 ## custom 강의 시간표에 추가
+### REQUEST
+### RESPONSE
 
 ## 시간표에 추가된 custom 강의 수정
+### REQUEST
+### RESPONSE
 
 ## 시간표에서 강의 삭제
+### REQUEST
+* request url
+```
+DELETE /api/v1/timetables/{timeTableId}/enrollments/{lectureId}
+```
 
+### RESPONSE
+```
+{
+  "message": "시간표에서 강의 삭제 완료"
+}
+```
 
 ## 시간표 삭제
 ### REQUEST
@@ -201,7 +248,59 @@ SUCCESS 201
 }
 ```
 
-
 ### official 강의 수정
+#### REQUEST
+* request url
+```
+PUT /api/v1/lectures/officials/{lectureId}
+```
+
+* request body
+```
+{
+  "name": "객체지향프로그래밍2",
+  "professor": "조세형"
+  "classRoom": "Y5411",
+  "semester": "SECOND",
+  "openYear": 2022,
+  "grade": "FRESHMAN",
+  "credit": 3.0,
+  "code": "0917",
+  "lectureType": "MAJOR",
+  "lectureDetails": [
+       {
+         "lectureDetailId": "33",
+         "day": "MON",
+         "startTime": "09:00",
+         "endTime": "10:50"
+       },
+       {
+        "lectureDetailId": "34",
+         "day": "WED",
+         "startTime": "09:00",
+         "endTime": "09:50"
+       }
+  ]
+}
+```
+
+#### RESPONSE
+```
+{
+  "message": "official 강의 수정 완료"
+}
+```
 
 ### official 강의 삭제
+#### REQUEST
+* request url
+```
+DELETE /api/v1/lectures/officials/{lectureId}
+```
+
+#### RESPONSE
+```
+{
+  "message": "official 강의 삭제 완료"
+}
+```
