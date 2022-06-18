@@ -115,8 +115,45 @@ GET /api/v1/timetables/{timeTableId}
 ### REQUEST
 * request url
 ```
-GET /api/v1/lectures/officials?sort={sort}&grade={grade1}&lecture-type={type1}&credit={credit}&searchType={searchType}&search={search}
+GET /api/v1/lectures/officials?sort={sort}&grade={grade1}&lecture-type={type1}&credit={credit1}&time={time1}&search={search}
 ```
+```sort```   
+* 정렬 기준
+* NAME, CODE 
+
+```grade```
+* FRESHMAN, SOPHOMORE, JUNIOR, SENIOR, ETC
+* 배열로 전달(택1)
+  * ```grade=FRESHMAN, SOPHOMORE```
+  * ```grade=FRESHMAN&grade=SOPHOMORE```
+
+```lecture-type```
+* MAJOR, ELECTIVE
+* 배열로 전달(택1)
+  * ```lecture-type=MAJOR, ELECTIVE```
+  * ```grade=MAJOR&grade=ELECTIVE```
+
+```credit```
+* 0, 0.5, 1, 1.5, 2, 2.5, 3, 3.5, 4
+* 배열로 전달(택1)
+  * ```credit=0.5, 1```
+  * ```credit=0.5&credit=1```
+
+```time```    
+* ```요일 시작시간-끝시간```
+  * ex) ```MON 12-13```
+* 배열로 전달(택1)
+  * ```time=MON 12-13, TUE 12-13```
+  * ```time=MON 12-13&time=TUE 12-13```
+
+```search```
+* ```검색타입-검색어```
+  * ex ```name-객체지향프로그래밍2```
+  * 검색타입   
+    * ```name```: 과목명
+    * ```professor```: 교수명
+    * ```code```: 과목코드 
+    * ```classroom```: 장소
 
 ### RESPONSE
 
@@ -210,7 +247,7 @@ PUT /api/v1/timetables/{timeTableId}/custom-lectures/{lectureId}
 ```
 {
   "name": "팀플 회의",
-  "professor": "조세형"
+  "professor": "조세형",
   "classRoom": "Y5411",
   "lectureDetails": [
        {
