@@ -177,9 +177,32 @@ POST /api/v1/timetables/{timeTableId}/custom-lectures
 
 
 ### RESPONSE
+* 성공
+```
+{
+  "message": "custom 강의 시간표에 추가 완료"
+}
+```
+
+* 실패
+  * 다른 강의와 시간이 겹치는 경우
+
+```
+{
+  "errorCode": "",
+  "message": ""
+}
+```
 
 ## 시간표에 추가된 custom 강의 수정
 ### REQUEST
+* request url
+```
+PUT /api/v1/timetables/{timeTableId}/custom-lectures/{lectureId}
+```
+
+* request body
+
 ### RESPONSE
 
 ## 시간표에서 강의 삭제
