@@ -157,7 +157,50 @@ GET /api/v1/lectures/officials?sort={sort}&grade={grade1}&lecture-type={type1}&c
 
 ### RESPONSE
 ```
-
+SUCCESS 200
+{
+  "message": "친구 요청 목록 조회 완료",
+  "data": {
+      "content": [
+        {
+            "lectureId": "45",
+            "name": "고급 객체지향 프로그래밍",
+            "professor": "장희정",
+            "classroom": "Y5437",
+            "grade": "SOPHOMORE",
+            "credit": 3,
+            "code": "0201",
+            "lectureType": "MAJOR"
+        },
+        ...
+      ],
+      "pageable": {
+        "sort": {
+            "empty": true,
+            "sorted": false,
+            "unsorted": true
+          },
+          "offset": 0,
+          "pageNumber": 0,
+          "pageSize": 5,
+          "paged": true,
+          "unpaged": false
+      },
+      "totalPages": 20,
+      "totalElements": 100,
+      "last": false,
+      "size": 5,
+      "number": 0,
+      "sort": {
+          "empty": true,
+          "sorted": false,
+          "unsorted": true
+      },
+      "numberOfElements": 5,
+      "first": false,
+      "empty": false
+  }
+}
 ```
 
 
