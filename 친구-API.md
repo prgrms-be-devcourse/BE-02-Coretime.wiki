@@ -135,19 +135,18 @@ SUCCESS 200
 }
 ```
 
-## 친구 요청 목록
+## 친구 요청 받은 목록
 ### REQUEST
 * request uri
 ```
-GET /api/v1/friends/requests?type={type}&page={page}&size={size}
+GET /api/v1/friends/requests?page={page}&size={size}
 ```
-```type```: 요청 보낸 목록의 경우 SEND, 요청 받은 목록의 경우 ACCEPT, 필수적으로 전달해야함
 
 ### RESPONSE
 ```
 SUCCESS 200
 {
-  "message": "친구 목록 조회 완료",
+  "message": "친구 요청 목록 조회 완료",
   "data": {
       "content": [
         {
