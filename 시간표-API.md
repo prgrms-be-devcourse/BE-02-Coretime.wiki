@@ -193,7 +193,7 @@ POST /api/v1/timetables/{timeTableId}/enrollments
 ### REQUEST
 * request url
 ```
-POST /api/v1/timetables/{timeTableId}/custom-lectures
+POST /api/v1/timetables/{timeTableId}/enrollments/custom-lectures
 ```
 
 * request body
