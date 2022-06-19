@@ -584,13 +584,25 @@ POST api/v1/posts/{postId}/like
 ```
 SUCCESS 200
 {
-  message : "좋아요 취소"
+  message : "좋아요"
 }
 ```
 ```
-SUCCESS 201
+FAILED 400
 {
-  message : "좋아요"
+  message: "해당 ID의 게시글이 존재하지 않습니다."
+}
+```
+## 게시글 좋아요 취소
+### request
+```
+DELETE api/v1/posts/{postId}/like
+```
+### response
+```
+SUCCESS 200
+{
+  message : "좋아요 취소"
 }
 ```
 ```
