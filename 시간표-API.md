@@ -115,8 +115,16 @@ GET /api/v1/timetables/{timeTableId}
 ### REQUEST
 * request url
 ```
-GET /api/v1/lectures/officials?sort={sort}&grade={grade1}&lecture-type={type1}&credit={credit1}&time={time1}&search={search}
+GET /api/v1/lectures/officials?year={year}&semester={semester}&sort={sort}&grade={grade1}&lecture-type={type1}&credit={credit1}&time={time1}&search={search}
 ```
+```year```
+* 필수값
+* 연도
+
+```semester```
+* 필수값
+* 학기
+
 ```sort```   
 * 정렬 기준
 * NAME, CODE 
@@ -168,9 +176,23 @@ SUCCESS 200
             "professor": "장희정",
             "classroom": "Y5437",
             "grade": "SOPHOMORE",
-            "credit": 3,
+            "credit": 3.0,
             "code": "0201",
-            "lectureType": "MAJOR"
+            "lectureType": "MAJOR",
+            "openYear": "2022",
+            "semester": "SECOND",
+            "lectureDetails": [
+              {
+                 "day": "MON",
+                 "startTime": "10:00",
+                 "endTime": "10:50"
+              },
+              {
+                 "day": "WED",
+                 "startTime": "10:00",
+                 "endTime": "11:50"
+              }
+            ]
         },
         ...
       ],
