@@ -156,6 +156,10 @@ GET /api/v1/lectures/officials?sort={sort}&grade={grade1}&lecture-type={type1}&c
     * ```classroom```: 장소
 
 ### RESPONSE
+```
+
+```
+
 
 ## official 강의 시간표에 추가
 ### REQUEST
