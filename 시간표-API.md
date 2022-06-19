@@ -13,7 +13,7 @@ POST /api/v1/timetables
   "year": 2022,
 }
 ```
-```semester```: 학기(FIRST, SECOND, SUMMER, WINNER)
+```semester```: 학기(FIRST, SECOND, SUMMER, WINTER)
 
 ### RESPONSE
 ```
