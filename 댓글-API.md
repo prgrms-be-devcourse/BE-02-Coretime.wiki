@@ -40,7 +40,7 @@ CreatedDate: 2022.06.16
 
 ```json
 "method": "POST"
-"uri": "/api/v1/board/{id}/posts/{id}/"
+"uri": "/api/v1/boards/{boardId}/posts/{postId}/"
 "body" : {
     "userId" : 1,
     "postId" : 1,
@@ -58,12 +58,13 @@ CreatedDate: 2022.06.16
 
 ```json
 HTTP/1.1 201
-Location: /api/board/{id}/posts/{id}
+Location: /api/boards/{boardId}/posts/{postId}
 Content-Type: application/json
 
 {
   "message" : "댓글 생성 성공",
   "data": {
+    "userId": 1,
     "parentId": null,
     "commentId": 1,
     "seq": 1,
@@ -102,6 +103,7 @@ Content-Type: application/json
 {
   "message" : "댓글 생성 성공",
   "data": {
+    "userId": 1,
     "parentId": 1,
     "commentId": 2,
     "seq": 2,
@@ -140,6 +142,7 @@ Content-Type: application/json
 {
   "message" : "댓글 생성 성공",
   "data": {
+    "userId": 1,
     "parentId": null,
     "commentId": 1,
     "seq": null,
@@ -156,15 +159,80 @@ Content-Type: application/json
 
 ### 댓글 조회 Request
 
-```json
+> 댓글 조회하는 요청 케이스를 페이징으로만 요청하도록 처리  
+> 즉 요청할 때, 쿼리 파라미터로 넣어서 받아오지 않고,  
+> 서버 내부에서 결정한 규칙으로 설정
 
+```json
+"method": "GET"
+"uri": "/api/v1/board/{id}/posts/{id}/comments"
 ```
 
 ### 댓글 조회 Response
 
 ```json
-fetch join으로 Post랑 Post 정보 다 불러와야할 것같은데...
-Post쪽 다시 보고 수정하겠습니다..
+HTTP/1.1 200
+{
+  "message" : "댓글 조회 성공",
+  "data": {
+    "content":[
+      {
+        "userId": 1,
+        "parentId": null,
+        "commentId": 1,
+        "seq": 1,
+        "content": "test1",
+        "children": [
+          {
+            "userId": 2,
+            "parentId": 1,
+            "commentId": 2,
+            "seq": null,
+            "content": "test2",
+            "children":[
+
+            ]
+          }
+        ]
+      },
+      {
+        "userId": 3,
+        "parentId": null,
+        "commentId": 3,
+        "seq": 2,
+        "content": "test3",
+        "children": [
+        ]
+      }
+
+    ],
+    "pageable":{
+      "sort": {
+        "empty": false,
+        "sorted": true,
+        "unsorted": false
+      },
+      "offset": 0,
+      "pageNumber": 0,
+      "pageSize": 20,
+      "paged": true,
+      "unpaged" : false
+    },
+    "totalpages": 1,
+    "totalElements": 3,
+    "last": true,
+    "numberOfElements": 3,
+    "first": true,
+    "size": 20,
+    "number": 0,
+    "sort":{
+      "sorted": true,
+      "unsorted": false,
+      "empty": true
+    },
+    "empty": false
+  }
+}
 ```
 
 ## 03. 댓글 삭제
@@ -174,7 +242,7 @@ Post쪽 다시 보고 수정하겠습니다..
 ### 댓글 삭제 Request
 
 ```json
-"method": "PUT"
+"method": "DELETE"
 "uri": "/api/v1/board/{id}/posts/{id}/comments"
 "body": {
   "commentId" : 1
@@ -235,6 +303,6 @@ HTTP/1.1 201
 HTTP/1.1 200
 "message" : "좋아요 삭제 성공",
   "data": {
-    
+
   }
 ```
