@@ -27,6 +27,7 @@ CreatedDate: 2022.06.16
 - [05. 댓글 좋아요 삭제](#05-댓글-좋아요-삭제)
   - [댓글 좋아요 삭제 Request](#댓글-좋아요-삭제-request)
   - [댓글 좋아요 삭제 Resposne](#댓글-좋아요-삭제-resposne)
+- [까먹지 않게 생각나는 대로 비즈니스 룰](#까먹지-않게-생각나는-대로-비즈니스-룰)
 
 ## 01. 댓글 생성
 
@@ -40,7 +41,7 @@ CreatedDate: 2022.06.16
 
 ```json
 "method": "POST"
-"uri": "/api/v1/boards/{boardId}/posts/{postId}/"
+"uri": "/api/v1/boards/{boardId}/posts/{postId}/comments"
 "body" : {
     "userId" : 1,
     "postId" : 1,
@@ -58,7 +59,7 @@ CreatedDate: 2022.06.16
 
 ```json
 HTTP/1.1 201
-Location: /api/boards/{boardId}/posts/{postId}
+Location: /api/v1/boards/{boardId}/posts/{postId}
 Content-Type: application/json
 
 {
@@ -97,7 +98,7 @@ Content-Type: application/json
 
 ```json
 HTTP/1.1 201
-Location: /api/board/{id}/posts/{id}
+Location: /api/v1/board/{id}/posts/{id}
 Content-Type: application/json
 
 {
@@ -136,7 +137,7 @@ Content-Type: application/json
 
 ```json
 HTTP/1.1 201
-Location: /api/board/{id}/posts/{id}
+Location: /api/v1/board/{id}/posts/{id}
 Content-Type: application/json
 
 {
@@ -163,6 +164,9 @@ Content-Type: application/json
 > 즉 요청할 때, 쿼리 파라미터로 넣어서 받아오지 않고,  
 > 서버 내부에서 결정한 규칙으로 설정
 
+- page size : 20개
+- 정렬 기준 : createdAt (추가하지 않음.)
+
 ```json
 "method": "GET"
 "uri": "/api/v1/board/{id}/posts/{id}/comments"
@@ -172,6 +176,8 @@ Content-Type: application/json
 
 ```json
 HTTP/1.1 200
+Content-Type: application/json
+
 {
   "message" : "댓글 조회 성공",
   "data": {
@@ -182,6 +188,7 @@ HTTP/1.1 200
         "commentId": 1,
         "seq": 1,
         "content": "test1",
+        "like": 3,
         "children": [
           {
             "userId": 2,
@@ -189,6 +196,7 @@ HTTP/1.1 200
             "commentId": 2,
             "seq": null,
             "content": "test2",
+            "like": 0,
             "children":[
 
             ]
@@ -201,6 +209,7 @@ HTTP/1.1 200
         "commentId": 3,
         "seq": 2,
         "content": "test3",
+        "like": 1,
         "children": [
         ]
       }
@@ -306,3 +315,10 @@ HTTP/1.1 200
 
   }
 ```
+
+## 까먹지 않게 생각나는 대로 비즈니스 룰
+
+- Post가 지워지면, 댓글이 모두 삭제된다.
+  - Post에 있는 부모 댓글 + 자식 댓글
+- 부모댓글이 지워진다고 해서, 자식댓글이 사라지는 것은 아니다.
+- 댓글이 지워지면 댓글의 좋아요도 같이 사라진다.
