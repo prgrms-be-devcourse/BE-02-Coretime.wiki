@@ -24,17 +24,6 @@ SUCCESS 200
         title : "제목",
         content : "내용",
         isAnonymous : true //없어도 되나?,
-        comments : [
-          {
-            user : {
-              user_id : 2,
-              user_name : "익명6"
-            },
-            content : "댓글 내용",
-            isDelete : false,
-            isAnonymous : true
-          },
-        ]
       }
     ],
   empty: true,
@@ -90,17 +79,6 @@ SUCCESS 200
         title : "제목",
         content : "내용",
         isAnonymous : true //없어도 되나?,
-        comments : [
-          {
-            user : {
-              user_id : 2,
-              user_name : "익명6"
-            },
-            content : "댓글 내용",
-            isDelete : false,
-            isAnonymous : true
-          },
-        ]
       }
     ],
   empty: true,
@@ -156,17 +134,6 @@ SUCCESS 200
         title : "제목",
         content : "내용",
         isAnonymous : true //없어도 되나?,
-        comments : [
-          {
-            user : {
-              user_id : 2,
-              user_name : "익명6"
-            },
-            content : "댓글 내용",
-            isDelete : false,
-            isAnonymous : true
-          },
-        ]
       }
     ],
   empty: true,
@@ -222,17 +189,6 @@ SUCCESS 200
         title : "제목",
         content : "내용",
         isAnonymous : true //없어도 되나?,
-        comments : [
-          {
-            user : {
-              user_id : 2,
-              user_name : "익명6"
-            },
-            content : "댓글 내용",
-            isDelete : false,
-            isAnonymous : true
-          },
-        ]
       }
     ],
   empty: true,
@@ -288,17 +244,6 @@ SUCCESS 200
         title : "제목",
         content : "내용",
         isAnonymous : true //없어도 되나?,
-        comments : [
-          {
-            user : {
-              user_id : 2,
-              user_name : "익명6"
-            },
-            content : "댓글 내용",
-            isDelete : false,
-            isAnonymous : true
-          },
-        ]
       }
     ],
   empty: true,
@@ -468,17 +413,6 @@ SUCCESS 200
         title : "제목",
         content : "내용",
         isAnonymous : true //없어도 되나?,
-        comments : [
-          {
-            user : {
-              user_id : 2,
-              user_name : "익명6"
-            },
-            content : "댓글 내용",
-            isDelete : false,
-            isAnonymous : true
-          },
-        ]
       }
     ],
   empty: true,
@@ -534,17 +468,6 @@ SUCCESS 200
         title : "제목",
         content : "내용",
         isAnonymous : true //없어도 되나?,
-        comments : [
-          {
-            user : {
-              user_id : 2,
-              user_name : "익명6"
-            },
-            content : "댓글 내용",
-            isDelete : false,
-            isAnonymous : true
-          },
-        ]
       }
     ],
   empty: true,
