@@ -1,5 +1,5 @@
 게시글 API 명세 페이지입니다.
-## 게시판 별 게시글 다건 조회
+## 01. 게시판 별 게시글 다건 조회
 ### request
 ```
 GET api/v1/boards/{boardId}/posts?page=&size=
@@ -54,7 +54,7 @@ SUCCESS 200
   }
 }
 ```
-## 핫 게시판 게시글 다건 조회
+## 02. 핫 게시판 게시글 다건 조회
 ### request
 ```
 GET api/v1/posts/hot?page=&size=
@@ -109,7 +109,7 @@ SUCCESS 200
   }
 }
 ```
-## 베스트 게시판 게시글 다건 조회
+## 03. 베스트 게시판 게시글 다건 조회
 ### request
 ```
 GET api/v1/posts/best?page=&size=
@@ -164,7 +164,7 @@ SUCCESS 200
   }
 }
 ```
-## 내가 쓴 글 조회
+## 04. 내가 쓴 글 조회
 ### request
 ```
 GET api/v1/my/posts
@@ -219,7 +219,7 @@ SUCCESS 200
   }
 }
 ```
-## 내가 댓글 단 글 조회
+## 05. 내가 댓글 단 글 조회
 ### request
 ```
 GET api/v1/my/commentposts
@@ -274,7 +274,7 @@ SUCCESS 200
   }
 }
 ```
-## 게시글 단건 조회
+## 06. 게시글 단건 조회
 ### request
 ```
 GET api/v1/posts/{postId}
@@ -317,7 +317,7 @@ FAILED 400
   message: "해당 ID의 게시글이 존재하지 않습니다."
 }
 ```
-## 게시글 생성
+## 07. 게시글 생성
 ### request
 ```
 POST api/v1/boards/{boardId}/posts
@@ -344,7 +344,7 @@ FAILED 400
   message: "게시글 생성에 필요한 항목이 비어있습니다."
 }
 ```
-## 게시글 수정
+## 08. 게시글 수정
 ### request
 ```
 PATCH api/v1/boards/{boardId}/posts/{postId}
@@ -370,7 +370,7 @@ FAILED 400
   message: "게시글 수정에 필요한 항목이 비어있습니다."
 }
 ```
-## 게시글 삭제
+## 09. 게시글 삭제
 ### request
 ```
 DELETE api/v1/boards/{boardId}/posts/{postId}
@@ -388,7 +388,7 @@ FAILED 400
   message: "해당 ID의 게시글이 존재하지 않습니다."
 }
 ```
-## 게시글 전체 검색
+## 10. 게시글 전체 검색
 ### request
 ```
 GET api/v1/posts?keyword=&page=&size=
@@ -443,7 +443,7 @@ SUCCESS 200
   }
 }
 ```
-## 게시판 게시글 검색
+## 11. 게시판 게시글 검색
 ### request
 ```
 GET api/v1/boards/{boardId}/posts?keyword=&page=&size=
@@ -498,7 +498,7 @@ SUCCESS 200
   }
 }
 ```
-## 게시글 좋아요
+## 12. 게시글 좋아요
 ### request
 ```
 POST api/v1/posts/{postId}/like
@@ -516,7 +516,7 @@ FAILED 400
   message: "해당 ID의 게시글이 존재하지 않습니다."
 }
 ```
-## 게시글 좋아요 취소
+## 13. 게시글 좋아요 취소
 ### request
 ```
 DELETE api/v1/posts/{postId}/like
