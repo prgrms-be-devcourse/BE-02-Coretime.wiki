@@ -111,6 +111,37 @@ GET /api/v1/timetables/{timeTableId}
 ```
 ```day```: MON, TUE, WED, THU, FRI, SAT, SUN
 
+## 시간표 이름 수정
+### REQUEST
+
+### RESPONSE
+
+## 시간표 삭제
+### REQUEST
+* request url
+```
+DELETE /api/v1/timetables/{timeTableId}
+```
+
+### RESPONSE
+* 성공
+```
+SUCCESS 200
+{
+  "message": "시간표 삭제 완료"
+}
+```
+
+* 실패
+  * 삭제를 요청한 시간표가 존재하지 않은 경우
+
+```
+{
+  "errorCode": "",
+  "message":""
+}
+```
+
 ## official 강의 검색
 ### REQUEST
 * request url
@@ -364,32 +395,6 @@ DELETE /api/v1/timetables/{timeTableId}/enrollments/{lectureId}
 ```
 {
   "message": "시간표에서 강의 삭제 완료"
-}
-```
-
-## 시간표 삭제
-### REQUEST
-* request url
-```
-DELETE /api/v1/timetables/{timeTableId}
-```
-
-### RESPONSE
-* 성공
-```
-SUCCESS 200
-{
-  "message": "시간표 삭제 완료"
-}
-```
-
-* 실패
-  * 삭제를 요청한 시간표가 존재하지 않은 경우
-
-```
-{
-  "errorCode": "",
-  "message":""
 }
 ```
 
