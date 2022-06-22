@@ -299,6 +299,7 @@ SUCCESS 200
     isAnonymous : true //없어도 되나?,
     comments : [
       {
+        commentId: 1
         user : {
           userId : 2,
           username : "익명6"
