@@ -348,7 +348,7 @@ FAILED 400
 ## 08. 게시글 수정
 ### request
 ```
-PATCH api/v1/boards/{boardId}/posts/{postId}
+PATCH api/v1/posts/{postId}
 
 {
   title : "제목",
@@ -374,7 +374,7 @@ FAILED 400
 ## 09. 게시글 삭제
 ### request
 ```
-DELETE api/v1/boards/{boardId}/posts/{postId}
+DELETE api/v1/posts/{postId}
 ```
 ### response
 ```
