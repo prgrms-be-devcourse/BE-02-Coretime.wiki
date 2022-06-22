@@ -12,13 +12,13 @@ SUCCESS 200
   data: {
     content: [
       {
-        post_id : 1,
+        postId : 1,
         board : {
-          board_id : 1,
+          boardId : 1,
           name : "자유게시판"
         },
         user : {
-          user_id : 1,
+          userId : 1,
           nickname : "익명7"
         },
         title : "제목",
@@ -67,13 +67,13 @@ SUCCESS 200
   data: {
     content: [
       {
-        post_id : 1,
+        postId : 1,
         board : {
-          board_id : 1,
+          boardId : 1,
           name : "자유게시판"
         },
         user : {
-          user_id : 1,
+          userId : 1,
           nickname : "익명7"
         },
         title : "제목",
@@ -122,13 +122,13 @@ SUCCESS 200
   data: {
     content: [
       {
-        post_id : 1,
+        postId : 1,
         board : {
-          board_id : 1,
+          boardId : 1,
           name : "자유게시판"
         },
         user : {
-          user_id : 1,
+          userId : 1,
           nickname : "익명7"
         },
         title : "제목",
@@ -177,13 +177,13 @@ SUCCESS 200
   data: {
     content: [
       {
-        post_id : 1,
+        postId : 1,
         board : {
-          board_id : 1,
+          boardId : 1,
           name : "자유게시판"
         },
         user : {
-          user_id : 1,
+          userId : 1,
           nickname : "익명7"
         },
         title : "제목",
@@ -232,13 +232,13 @@ SUCCESS 200
   data: {
     content: [
       {
-        post_id : 1,
+        postId : 1,
         board : {
-          board_id : 1,
+          boardId : 1,
           name : "자유게시판"
         },
         user : {
-          user_id : 1,
+          userId : 1,
           nickname : "익명7"
         },
         title : "제목",
@@ -285,13 +285,13 @@ SUCCESS 200
 {
   message : "조회 성공"
   data : {
-    post_id : 1,
+    postId : 1,
     board : {
-      board_id : 1,
+      boardId : 1,
       name : "자유게시판"
     },
     user : {
-      user_id : 1,
+      userId : 1,
       nickname : "익명7"
     },
     title : "제목",
@@ -300,8 +300,8 @@ SUCCESS 200
     comments : [
       {
         user : {
-          user_id : 2,
-          user_name : "익명6"
+          userId : 2,
+          username : "익명6"
         },
         content : "댓글 내용",
         isDelete : false,
@@ -334,7 +334,7 @@ SUCCESS 201
 {
   message : "생성 완료",
   data : {
-    post_id : 2
+    postId : 2
   }
 }
 ```
@@ -360,7 +360,7 @@ SUCCESS 200
 {
   message : "수정 완료",
   data : {
-    post_id : 2
+    postId : 2
   }
 }
 ```
@@ -401,13 +401,13 @@ SUCCESS 200
   data: {
     content: [
       {
-        post_id : 1,
+        postId : 1,
         board : {
-          board_id : 1,
+          boardId : 1,
           name : "자유게시판"
         },
         user : {
-          user_id : 1,
+          userId : 1,
           nickname : "익명7"
         },
         title : "제목",
@@ -456,13 +456,13 @@ SUCCESS 200
   data: {
     content: [
       {
-        post_id : 1,
+        postId : 1,
         board : {
-          board_id : 1,
+          boardId : 1,
           name : "자유게시판"
         },
         user : {
-          user_id : 1,
+          userId : 1,
           nickname : "익명7"
         },
         title : "제목",
