@@ -167,7 +167,7 @@ SUCCESS 200
 ## 04. 내가 쓴 글 조회
 ### request
 ```
-GET api/v1/my/posts
+GET api/v1/posts/my
 ```
 ### response
 ```
@@ -222,7 +222,7 @@ SUCCESS 200
 ## 05. 내가 댓글 단 글 조회
 ### request
 ```
-GET api/v1/my/commentposts
+GET api/v1/posts/mycomment
 ```
 ### response
 ```
