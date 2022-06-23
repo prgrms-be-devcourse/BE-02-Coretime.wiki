@@ -135,7 +135,7 @@ SUCCESS 200
 }
 ```
 
-## 친구 요청 받은 목록
+## 친구 요청 받은 목록 조회
 ### REQUEST
 * request uri
 ```
