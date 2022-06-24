@@ -40,7 +40,7 @@ SUCCESS 200
   "data": {
       "timetables": [
         {
-            "timeTableId": "11",
+            "timetableId": "11",
             "name": "시간표1"
         },
         ...
@@ -59,7 +59,7 @@ GET /api/v1/timetables/{timeTableId}
 ### RESPONSE
 ```
 {
-  "message": "시간표 목록 조회 완료",
+  "message": "시간표 조회 완료",
   "data": {
     {
       "timeTableId": "11",
