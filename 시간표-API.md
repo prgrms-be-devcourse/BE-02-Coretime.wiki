@@ -41,9 +41,7 @@ SUCCESS 200
       "timetables": [
         {
             "timeTableId": "11",
-            "name": "시간표1",
-            "year": 2022,
-            "semester": "SECOND"
+            "name": "시간표1"
         },
         ...
       ]
