@@ -252,10 +252,8 @@ Content-Type: application/json
 
 ```json
 "method": "DELETE"
-"uri": "/api/v1/board/{id}/posts/{id}/comments"
-"body": {
-  "commentId" : 1
-}
+"uri": "/api/v1/comments/{commentId}"
+
 ```
 
 ### 댓글 삭제 Response
