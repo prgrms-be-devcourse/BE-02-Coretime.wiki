@@ -61,7 +61,6 @@ GET /api/v1/timetables/{timeTableId}
 {
   "message": "시간표 조회 완료",
   "data": {
-    {
       "timeTableId": "11",
       "name": "시간표1",
       "year": 2022,
@@ -103,7 +102,6 @@ GET /api/v1/timetables/{timeTableId}
         },
         ...
       ]
-    }
   }
 }
 ```
