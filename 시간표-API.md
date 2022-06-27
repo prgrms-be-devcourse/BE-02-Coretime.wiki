@@ -194,7 +194,7 @@ GET /api/v1/lectures/officials?page={page}&size={size}year={year}&semester={seme
 ```
 SUCCESS 200
 {
-  "message": "친구 요청 목록 조회 완료",
+  "message": "강의 목록 조회 완료",
   "data": {
       "content": [
         {
