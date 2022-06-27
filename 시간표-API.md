@@ -206,8 +206,6 @@ SUCCESS 200
             "credit": 3.0,
             "code": "0201",
             "lectureType": "MAJOR",
-            "openYear": "2022",
-            "semester": "SECOND",
             "lectureDetails": [
               {
                  "day": "MON",
