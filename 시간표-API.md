@@ -138,11 +138,11 @@ SUCCESS 200
 }
 ```
 
-## official 강의 검색
+## official 강의 조회
 ### REQUEST
 * request url
 ```
-GET /api/v1/lectures/officials?year={year}&semester={semester}&sort={sort}&grade={grade1}&lecture-type={type1}&credit={credit1}&time={time1}&search={search}
+GET /api/v1/lectures/officials?page={page}&size={size}year={year}&semester={semester}&sort={sort}&grade={grade1}&lecture-type={type1}&credit={credit1}&time={time1}&search={search}
 ```
 ```year```
 * 필수값
