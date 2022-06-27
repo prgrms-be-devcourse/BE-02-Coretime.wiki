@@ -24,6 +24,8 @@ SUCCESS 200
         title : "제목",
         content : "내용",
         isAnonymous : true //없어도 되나?,
+        commentCount : 1,
+        likeCount : 0
       }
     ],
   empty: true,
@@ -79,6 +81,8 @@ SUCCESS 200
         title : "제목",
         content : "내용",
         isAnonymous : true //없어도 되나?,
+        commentCount : 1,
+        likeCount : 0
       }
     ],
   empty: true,
@@ -134,6 +138,8 @@ SUCCESS 200
         title : "제목",
         content : "내용",
         isAnonymous : true //없어도 되나?,
+        commentCount : 1,
+        likeCount : 0
       }
     ],
   empty: true,
@@ -189,6 +195,8 @@ SUCCESS 200
         title : "제목",
         content : "내용",
         isAnonymous : true //없어도 되나?,
+        commentCount : 1,
+        likeCount : 0
       }
     ],
   empty: true,
@@ -244,6 +252,8 @@ SUCCESS 200
         title : "제목",
         content : "내용",
         isAnonymous : true //없어도 되나?,
+        commentCount : 1,
+        likeCount : 0
       }
     ],
   empty: true,
@@ -308,7 +318,8 @@ SUCCESS 200
         isDelete : false,
         isAnonymous : true
       },
-    ]
+    ],
+    likeCount : 0
   }
 }
 ```
@@ -414,6 +425,8 @@ SUCCESS 200
         title : "제목",
         content : "내용",
         isAnonymous : true //없어도 되나?,
+        commentCount : 1,
+        likeCount : 0
       }
     ],
   empty: true,
@@ -469,6 +482,8 @@ SUCCESS 200
         title : "제목",
         content : "내용",
         isAnonymous : true //없어도 되나?,
+        commentCount : 1,
+        likeCount : 0
       }
     ],
   empty: true,
